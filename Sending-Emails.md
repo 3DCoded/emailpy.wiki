@@ -6,7 +6,7 @@ message = manager.send(
     body="<Body>", # Optional
     html="<HTML>", # Optional
     attachments="<List of attachments to send>", # Optional
-    nofileattach="<List of NoFileAttachments to send (see [here](no-file-attachments))>", # Optional
+    nofileattach="<List of NoFileAttachments to send ```(see [here](no-file-attachments))```>", # Optional
 )
 print("Sending...")
 while not message.sent:
