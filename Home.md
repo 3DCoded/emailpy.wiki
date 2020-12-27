@@ -1,6 +1,6 @@
 Welcome to the emailpy wiki! 
 
-Before you use any of the features below, please create an `EmailManager` object from [here](creating-an-email-manager-object)
+Before you use any of the features below, please create an `EmailManager` object from [here](creating-an-email-manager)
 
 Main Features:
 * sending emails
